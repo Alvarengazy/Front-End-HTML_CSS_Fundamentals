@@ -1,5 +1,4 @@
-::: {align="center"}
-# 🌐 Front-End --- HTML & CSS Fundamentals
+# 🌐 Front-End — HTML & CSS Fundamentals
 
 **Structure content. Style interfaces. Build solid foundations.**
 
@@ -12,23 +11,14 @@ Um estudo prático de HTML5, CSS3 e dos fundamentos das interfaces Web.
 ![Area](https://img.shields.io/badge/Area-Front--End-61DAFB)
 ![Documentation](https://img.shields.io/badge/Documentation-Bilingual-blue)
 
-[English](#-english) · [Português](#-português) · [Roadmap](#-roadmap) ·
-[Project Structure](#-project-structure)
-:::
+[English](#english) · [Português](#português) · [Roadmap](#roadmap) ·
+[Project Structure](#project-structure)
 
 ------------------------------------------------------------------------
 
-```{=html}
-<details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}🇺🇸 English`</strong>`{=html}
-```{=html}
-</summary>
-```
-## 📌 About the project
+## 🇺🇸 English
+
+### 📌 About the project
 
 This repository documents the first stages of my Front-End development
 studies, covering HTML5 and CSS3.
@@ -40,33 +30,33 @@ layout, and responsiveness.
 The practical project is a personal learning page built with HTML and
 CSS, without JavaScript.
 
-## 📚 What you will find here
+### 📚 What you will find here
 
-### HTML5
+#### HTML5
 
--   Document structure and metadata.
--   Headings, paragraphs, and text organization.
--   Attributes, IDs, and classes.
--   Lists, links, and in-page navigation.
--   Semantic elements: `header`, `nav`, `main`, `section`, and `footer`.
--   Images and alternative text.
--   Forms and form controls.
--   Tables and structured data.
+- Document structure and metadata.
+- Headings, paragraphs, and text organization.
+- Attributes, IDs, and classes.
+- Lists, links, and in-page navigation.
+- Semantic elements: `header`, `nav`, `main`, `section`, and `footer`.
+- Images and alternative text.
+- Forms and form controls.
+- Tables and structured data.
 
-### CSS3
+#### CSS3
 
--   CSS syntax and external stylesheets.
--   Basic selectors, classes, and IDs.
--   Cascade, specificity, and inheritance.
--   Colors and typography.
--   Box Model: `content`, `padding`, `border`, and `margin`.
--   Display and layout fundamentals.
--   Flexbox.
--   Pseudo-classes and pseudo-elements.
--   Responsive design with media queries.
--   Visual styling and interaction states.
+- CSS syntax and external stylesheets.
+- Basic selectors, classes, and IDs.
+- Cascade, specificity, and inheritance.
+- Colors and typography.
+- Box Model: `content`, `padding`, `border`, and `margin`.
+- Display and layout fundamentals.
+- Flexbox.
+- Pseudo-classes and pseudo-elements.
+- Responsive design with media queries.
+- Visual styling and interaction states.
 
-## 🧱 HTML structure
+### 🧱 HTML structure
 
 HTML defines the structure and meaning of the page content.
 
@@ -94,7 +84,7 @@ HTML defines the structure and meaning of the page content.
 </html>
 ```
 
-## 🎨 CSS styling
+### 🎨 CSS styling
 
 CSS controls how HTML elements are displayed.
 
@@ -119,7 +109,7 @@ nav {
 }
 ```
 
-## 🧩 Practical scope
+### 🧩 Practical scope
 
 The page uses HTML for structure and CSS for visual presentation. It
 does not use JavaScript.
@@ -127,23 +117,11 @@ does not use JavaScript.
 The form is part of the page structure and visual layout; it is not
 connected to a server-side processing endpoint.
 
-```{=html}
-</details>
-```
-
 ------------------------------------------------------------------------
 
-```{=html}
-<details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}🇧🇷 Português`</strong>`{=html}
-```{=html}
-</summary>
-```
-## 📌 Sobre o projeto
+## 🇧🇷 Português
+
+### 📌 Sobre o projeto
 
 Este repositório documenta as primeiras etapas dos meus estudos de
 desenvolvimento Front-end, abrangendo HTML5 e CSS3.
@@ -155,33 +133,33 @@ apresentação visual, o layout e a responsividade.
 O projeto prático consiste em uma página pessoal de estudos construída
 com HTML e CSS, sem utilização de JavaScript.
 
-## 📚 O que você encontrará aqui
+### 📚 O que você encontrará aqui
 
-### HTML5
+#### HTML5
 
--   Estrutura do documento e metadados.
--   Títulos, parágrafos e organização de textos.
--   Atributos, IDs e classes.
--   Listas, links e navegação interna.
--   Elementos semânticos: `header`, `nav`, `main`, `section` e `footer`.
--   Imagens e textos alternativos.
--   Formulários e campos.
--   Tabelas e dados estruturados.
+- Estrutura do documento e metadados.
+- Títulos, parágrafos e organização de textos.
+- Atributos, IDs e classes.
+- Listas, links e navegação interna.
+- Elementos semânticos: `header`, `nav`, `main`, `section` e `footer`.
+- Imagens e textos alternativos.
+- Formulários e campos.
+- Tabelas e dados estruturados.
 
-### CSS3
+#### CSS3
 
--   Sintaxe CSS e folhas de estilo externas.
--   Seletores básicos, classes e IDs.
--   Cascata, especificidade e herança.
--   Cores e tipografia.
--   Box Model: `content`, `padding`, `border` e `margin`.
--   Fundamentos de exibição e layout.
--   Flexbox.
--   Pseudo-classes e pseudo-elementos.
--   Design responsivo com media queries.
--   Estilização visual e estados de interação.
+- Sintaxe CSS e folhas de estilo externas.
+- Seletores básicos, classes e IDs.
+- Cascata, especificidade e herança.
+- Cores e tipografia.
+- Box Model: `content`, `padding`, `border` e `margin`.
+- Fundamentos de exibição e layout.
+- Flexbox.
+- Pseudo-classes e pseudo-elementos.
+- Design responsivo com media queries.
+- Estilização visual e estados de interação.
 
-## 🧱 Estrutura HTML
+### 🧱 Estrutura HTML
 
 O HTML define a estrutura e o significado do conteúdo da página.
 
@@ -209,7 +187,7 @@ O HTML define a estrutura e o significado do conteúdo da página.
 </html>
 ```
 
-## 🎨 Estilização CSS
+### 🎨 Estilização CSS
 
 O CSS controla como os elementos HTML são apresentados visualmente.
 
@@ -234,7 +212,7 @@ nav {
 }
 ```
 
-## 🧩 Escopo prático
+### 🧩 Escopo prático
 
 A página utiliza HTML para a estrutura e CSS para a apresentação visual.
 Não há utilização de JavaScript.
@@ -243,38 +221,18 @@ O formulário faz parte da estrutura e da apresentação visual da página;
 ele ainda não está conectado a um destino no servidor para processamento
 dos dados.
 
-```{=html}
-</details>
-```
-
 ------------------------------------------------------------------------
 
 ## 🗺️ Roadmap
 
-  -----------------------------------------------------------------------
-  Stage / Etapa                       Status
-  ----------------------------------- -----------------------------------
-  HTML5 --- Structure and semantics / ✅ Completed / Concluído
-  Estrutura e semântica               
-
-  CSS3 --- Styling and responsive     ✅ Completed / Concluído
-  layouts / Estilização e layouts     
-  responsivos                         
-
-  JavaScript --- Programming and      ⏳ Next / Próxima etapa
-  interactivity / Programação e       
-  interatividade                      
-
-  DOM and browser events / DOM e      🔜 Future / Futuro
-  eventos do navegador                
-
-  HTTP and API integration /          🔜 Future / Futuro
-  Integração com HTTP e APIs          
-
-  UX/UI --- Usability and interface   🔜 Future / Futuro
-  design / Usabilidade e design de    
-  interfaces                          
-  -----------------------------------------------------------------------
+| Stage / Etapa                                                               | Status                   |
+|-----------------------------------------------------------------------------|--------------------------|
+| HTML5 — Structure and semantics / Estrutura e semântica                     | ✅ Completed / Concluído |
+| CSS3 — Styling and responsive layouts / Estilização e layouts responsivos   | ✅ Completed / Concluído |
+| JavaScript — Programming and interactivity / Programação e interatividade   | ⏳ Next / Próxima etapa  |
+| DOM and browser events / DOM e eventos do navegador                         | 🔜 Future / Futuro       |
+| HTTP and API integration / Integração com HTTP e APIs                       | 🔜 Future / Futuro       |
+| UX/UI — Usability and interface design / Usabilidade e design de interfaces | 🔜 Future / Futuro       |
 
 ------------------------------------------------------------------------
 
@@ -292,17 +250,15 @@ fundamentos-front-end/
 
 ### Main files / Arquivos principais
 
-1.  `README.md` --- project documentation / documentação do projeto.
-2.  `index.html` --- main page structure / estrutura da página
-    principal.
-3.  `css/style.css` --- visual styles and responsive layout / estilos
+1.  `README.md` — project documentation / documentação do projeto.
+2.  `index.html` — main page structure / estrutura da página principal.
+3.  `css/style.css` — visual styles and responsive layout / estilos
     visuais e layout responsivo.
-4.  `imagens/` --- images used by the page / imagens utilizadas pela
+4.  `imagens/` — images used by the page / imagens utilizadas pela
     página.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
 ## 🧠 Philosophy
 
 > Structure first. Meaning matters. Build with purpose.
@@ -312,4 +268,3 @@ fundamentos-front-end/
 Made with ☕, curiosity, and consistency.
 
 Feito com ☕, curiosidade e consistência.
-:::
