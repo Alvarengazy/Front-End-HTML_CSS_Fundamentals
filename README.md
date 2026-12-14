@@ -124,8 +124,8 @@ nav {
 The page uses HTML for structure and CSS for visual presentation. It
 does not use JavaScript.
 
-The form is currently part of the page structure and visual layout; it
-is not connected to a server-side processing endpoint.
+The form is part of the page structure and visual layout; it is not
+connected to a server-side processing endpoint.
 
 ```{=html}
 </details>
