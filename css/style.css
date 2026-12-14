@@ -1,0 +1,267 @@
+/* DEFINE COMO A LARGURA E A ALTURA DOS ELEMENTOS SERÃO CALCULADAS */
+* {
+  box-sizing: border-box;
+}
+
+/* ALTERA O COMPORTAMENTO DO SCROLL */
+html {
+  scroll-behavior: smooth;
+}
+
+/* COR DE FUNDO, TIPO DE FONTE, ALTURA DAS LINHAS E COR DO TEXTO */
+body {
+  background-color: #242424;
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+  color: #e8e8e8;
+}
+
+/* FUNDO, ESPAÇAMENTO INTERNO E BORDA INFERIOR DO CABEÇALHO */
+header {
+  background-color: #1b1b1b;
+  padding: 32px 8%;
+  border-bottom: 2px solid #920000;
+}
+
+/* TODAS AS ALTERAÇÕES DO TÍTULO PRINCIPAL */
+h1 {
+  display: inline-block;
+  margin-bottom: 24px;
+  padding-left: 12px;
+  color: #e8e8e8;
+  font-family: "Montserrat", sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  border-left: 4px solid #920000;
+}
+
+/* ORGANIZA OS ELEMENTOS DO MENU COM FLEXBOX, PERMITE QUEBRAR LINHAS E DEFINE ESPAÇAMENTO */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* REMOVE A DECORAÇÃO PADRÃO DOS LINKS */
+nav a {
+  text-decoration: none;
+}
+
+/* CONTROLA A LARGURA E CENTRALIZA O CONTEÚDO PRINCIPAL */
+main {
+  width: min(1100px, 84%);
+  margin: 0 auto;
+}
+
+/* ORGANIZA E ESTILIZA CADA SEÇÃO DA PÁGINA */
+section {
+  margin-bottom: 32px;
+  padding: 28px;
+  background-color: #303030;
+  border: 1px solid #414141;
+  border-radius: 10px;
+}
+
+/* DEFINE A APARÊNCIA DOS TÍTULOS DAS SEÇÕES */
+h2 {
+  margin-bottom: 20px;
+  color: #e8e8e8;
+  font-family: "Montserrat", sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+/* CONTROLA A LARGURA E A COR DOS SUBTÍTULOS */
+.subtitulo {
+  width: fit-content;
+  color: #d78b8b;
+}
+
+/* CRIA UMA LINHA ABAIXO DOS SUBTÍTULOS */
+.subtitulo::after {
+  content: "";
+  display: block;
+  height: 3px;
+  margin-top: 8px;
+  background-color: #920000;
+}
+
+/* DEFINE A COR E O ESPAÇAMENTO ENTRE AS LINHAS DOS PARÁGRAFOS */
+p {
+  color: #d0d0d0;
+  line-height: 1.7;
+}
+
+/* ORGANIZA A LISTA DE TECNOLOGIAS COM FLEXBOX */
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 0;
+  list-style: none;
+}
+
+/* ESTILIZA CADA ITEM DA LISTA */
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background-color: #383838;
+  border: 1px solid #505050;
+  border-radius: 8px;
+}
+
+/* CONTROLA O TAMANHO E O AJUSTE DAS IMAGENS DA LISTA */
+li img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* CONFIGURA A TABELA PARA OCUPAR TODA A LARGURA DISPONÍVEL */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+/* DEFINE ESPAÇAMENTO, ALINHAMENTO E BORDA DAS CÉLULAS */
+th,
+td {
+  padding: 14px;
+  border-bottom: 1px solid #505050;
+}
+
+/* DESTACA O CABEÇALHO DA TABELA */
+th {
+  color: #e8e8e8;
+  background-color: #383838;
+}
+
+/* ALTERA A COR DA LINHA DA TABELA QUANDO O MOUSE PASSA SOBRE ELA */
+tbody tr:hover {
+  background-color: #3b3b3b;
+}
+
+/* ESTILIZA OS LINKS DA SEÇÃO DE LINKS */
+#links a {
+  color: #d78b8b;
+  text-decoration: none;
+}
+
+/* ADICIONA SUBLINHADO AO LINK QUANDO O MOUSE PASSA SOBRE ELE */
+#links a:hover {
+  text-decoration: underline;
+}
+
+/* ORGANIZA OS ELEMENTOS DO FORMULÁRIO EM UMA COLUNA */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* DESTACA OS RÓTULOS DOS CAMPOS DO FORMULÁRIO */
+label {
+  font-weight: 600;
+}
+
+/* ESTILIZA OS CAMPOS DE TEXTO E A ÁREA DE MENSAGEM */
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  color: #e8e8e8;
+  background-color: #383838;
+  border: 1px solid #505050;
+  border-radius: 6px;
+  font: inherit;
+}
+
+/* DEFINE A ALTURA MÍNIMA E PERMITE REDIMENSIONAR A ÁREA DE MENSAGEM */
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* DESTACA O CAMPO QUE ESTÁ RECEBENDO FOCO */
+input:focus,
+textarea:focus {
+  outline: 2px solid #920000;
+  border-color: #920000;
+}
+
+/* ESTILIZA O BOTÃO DE ENVIO */
+button {
+  padding: 12px 20px;
+  color: #ffffff;
+  background-color: #920000;
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ALTERA A COR DO BOTÃO QUANDO O MOUSE PASSA SOBRE ELE */
+button:hover {
+  background-color: #b00000;
+}
+
+/* ESTILIZA O RODAPÉ DA PÁGINA */
+footer {
+  padding: 24px 8%;
+  color: #b0b0b0;
+  background-color: #1b1b1b;
+  text-align: center;
+  border-top: 1px solid #414141;
+}
+
+/* ADAPTA A PÁGINA PARA TELAS COM ATÉ 600 PIXELS DE LARGURA */
+@media (max-width: 600px) {
+  /* REDUZ O ESPAÇAMENTO INTERNO DO CABEÇALHO */
+  header {
+    padding: 24px 5%;
+  }
+
+  /* REDUZ O TAMANHO DO TÍTULO PRINCIPAL */
+  h1 {
+    font-size: 28px;
+  }
+
+  /* REDUZ O ESPAÇAMENTO ENTRE OS LINKS DO MENU */
+  nav {
+    gap: 14px;
+  }
+
+  /* AUMENTA A ÁREA RELATIVA DO CONTEÚDO PRINCIPAL */
+  main {
+    width: 92%;
+  }
+
+  /* REDUZ O ESPAÇAMENTO INTERNO DAS SEÇÕES */
+  section {
+    padding: 20px;
+  }
+
+  /* REDUZ O TAMANHO DOS TÍTULOS DAS SEÇÕES */
+  h2 {
+    font-size: 20px;
+  }
+
+  /* ORGANIZA OS ITENS DA LISTA VERTICALMENTE */
+  ul {
+    flex-direction: column;
+  }
+
+  /* REDUZ O TAMANHO DO TEXTO E O ESPAÇAMENTO DAS CÉLULAS DA TABELA */
+  table {
+    font-size: 14px;
+  }
+
+  th,
+  td {
+    padding: 10px;
+  }
+}
